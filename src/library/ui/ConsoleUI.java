@@ -32,7 +32,6 @@ public class ConsoleUI {
         this.running = true;
     }
 
-    // Application menu
 
     public void run() {
 
@@ -77,7 +76,6 @@ public class ConsoleUI {
         System.out.println("-------------------------------------");
     }
 
-    // Menu option handler
 
     private void handleMenuOption(int option) {
 
@@ -142,7 +140,6 @@ public class ConsoleUI {
         }
     }
 
-    // Item display methods
 
     private void displayAllItems() {
 
@@ -179,7 +176,6 @@ public class ConsoleUI {
         }
     }
 
-    // Add book
 
     private void addBook() {
 
@@ -204,7 +200,6 @@ public class ConsoleUI {
         System.out.println("Knjiga je uspešno dodana!");
     }
 
-    // Add magazine
 
     private void addMagazine() {
 
@@ -229,7 +224,6 @@ public class ConsoleUI {
         System.out.println("Magazin je uspešno dodat!");
     }
 
-    // Member management
 
     private void registerMember() {
 
@@ -271,7 +265,6 @@ public class ConsoleUI {
         }
     }
 
-    // Borrow an item
 
     private void borrowItem() {
 
@@ -294,7 +287,6 @@ public class ConsoleUI {
         }
     }
 
-    // Return an item
 
     private void returnItem() {
 
@@ -313,7 +305,6 @@ public class ConsoleUI {
         }
     }
 
-    // Loan display methods
 
     private void displayAllLoans() {
 
@@ -360,7 +351,6 @@ public class ConsoleUI {
         }
     }
 
-    // Search items
 
     private void searchItems() {
 
@@ -382,7 +372,6 @@ public class ConsoleUI {
         displayItems(results, "Nisu pronadjene odgovarjauće stavke.");
     }
 
-    // Input methods
 
     private String readLine(String message) {
 

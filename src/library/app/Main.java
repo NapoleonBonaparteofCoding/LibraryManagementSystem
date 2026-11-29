@@ -20,11 +20,9 @@ public class Main {
         consoleUI.run();
     }
 
-    // Load initial application data
 
     private static void loadSampleData(LibraryService service) {
 
-        // Sample books
 
         service.addItem(new Book(
             "B001",
@@ -42,25 +40,23 @@ public class Main {
             "978-0134685991"
         ));
 
-        // Sample magazines
 
         service.addItem(new Magazine(
             "M001",
-            "Plava grobnica",
+            "Tempo",
             2024,
-            "Milutin Bojic",
+            "Politika",
             1
         ));
 
         service.addItem(new Magazine(
             "M002",
-            "Prokleta avlija",
+            "National geography",
             2023,
-            "Ivo Andric",
+            "Neki Ameri",
             5
         ));
 
-        // Sample members
 
         service.addMember(new Member(
             "U001",

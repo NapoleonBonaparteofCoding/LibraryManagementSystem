@@ -118,7 +118,3 @@ Aplikacija čuva podatke u memoriji pomoću ArrayList kolekcija.
 Ne koristi se spoljna baza podataka.
 
 Svi podaci aplikacije se resetuju kada se program ponovo pokrene.
-
-## Status projekta
-
-Završen – Školski projekat.

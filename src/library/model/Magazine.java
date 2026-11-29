@@ -19,7 +19,6 @@ public class Magazine extends LibraryItem {
         setIssueNumber(issueNumber);
     }
 
-    // Getters and setters
 
     public String getPublisher() {
         return publisher;
@@ -49,7 +48,6 @@ public class Magazine extends LibraryItem {
         this.issueNumber = issueNumber;
     }
 
-    // Overridden methods
 
     @Override
     public String getItemType() {

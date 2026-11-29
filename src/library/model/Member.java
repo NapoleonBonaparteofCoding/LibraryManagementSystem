@@ -27,7 +27,6 @@ public class Member {
         setPhone(phone);
     }
 
-    // Getters and setters
 
     public String getMemberId() {
         return memberId;
@@ -126,7 +125,6 @@ public class Member {
         this.phone = normalizedPhone;
     }
 
-    // Additional methods
 
     public String getFullName() {
         return firstName + " " + lastName;

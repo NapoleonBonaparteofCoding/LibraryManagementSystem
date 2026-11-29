@@ -15,7 +15,6 @@ public abstract class LibraryItem implements Borrowable {
         this.available = true;
     }
 
-    // Getters and setters
 
     public String getId() {
         return id;
@@ -59,7 +58,6 @@ public abstract class LibraryItem implements Borrowable {
         this.publicationYear = publicationYear;
     }
 
-    // Borrowable interface implementation
 
     @Override
     public boolean borrow() {
@@ -86,7 +84,6 @@ public abstract class LibraryItem implements Borrowable {
         return available;
     }
 
-    // Abstract methods
 
     public abstract String getItemType();
 

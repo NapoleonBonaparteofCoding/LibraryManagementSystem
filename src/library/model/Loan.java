@@ -12,7 +12,6 @@ public class Loan {
     private LocalDate dueDate;
     private LocalDate returnDate;
 
-    // Constructor
 
     public Loan(
             String loanId,
@@ -30,7 +29,6 @@ public class Loan {
         this.returnDate = null;
     }
 
-    // Getters and setters
 
     public String getLoanId() {
         return loanId;
@@ -158,7 +156,6 @@ public class Loan {
         this.returnDate = returnDate;
     }
 
-    // Loan management methods
 
     public boolean isReturned() {
         return returnDate != null;

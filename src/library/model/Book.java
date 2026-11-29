@@ -19,7 +19,6 @@ public class Book extends LibraryItem {
         setIsbn(isbn);
     }
 
-    // Getters and setters
 
     public String getAuthor() {
         return author;
@@ -49,7 +48,6 @@ public class Book extends LibraryItem {
         this.isbn = isbn.trim();
     }
 
-    // Overridden methods
 
     @Override
     public String getItemType() {

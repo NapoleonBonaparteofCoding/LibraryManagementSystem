@@ -19,7 +19,6 @@ public class LibraryService {
 
     private int nextLoanNumber;
 
-    // Constructor
 
     public LibraryService() {
         this.items = new ArrayList<>();
@@ -28,7 +27,6 @@ public class LibraryService {
         this.nextLoanNumber = 1;
     }
 
-    // Item management
 
     public void addItem(LibraryItem item) {
 
@@ -101,7 +99,6 @@ public class LibraryService {
         return results;
     }
 
-    // Member management
 
     public void addMember(Member member) {
 
@@ -151,7 +148,6 @@ public class LibraryService {
         return new ArrayList<>(members);
     }
 
-    // Loan management
 
     public boolean borrowItem(String memberId, String itemId) {
 
@@ -261,7 +257,6 @@ public class LibraryService {
         return overdueLoans;
     }
 
-    // Utility methods
 
     private String generateLoanId() {
         return "LN-" + nextLoanNumber++;
